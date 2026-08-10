@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Install mkscript on macOS, Ubuntu, Debian, Fedora, and RHEL</title>
+    <meta name="description" content="Install mkscript with Homebrew on macOS, with apt on Ubuntu and Debian, and with dnf or yum on Fedora, Rocky Linux, AlmaLinux, and RHEL-style systems.">
+    <link rel="canonical" href="https://seriouscoding.github.io/install/">
+    <meta property="og:title" content="Install mkscript">
+    <meta property="og:description" content="Install mkscript on macOS and Linux with copy-paste commands.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seriouscoding.github.io/install/">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="/">seriousCoding packages</a>
+        <div class="nav-links">
+          <a href="/mkscript/">mkscript</a>
+          <a href="/install/">Install</a>
+          <a href="/releases/">Releases</a>
+          <a href="https://github.com/seriousCoding/mkscript">GitHub</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Install guide</div>
+        <h1>Install mkscript on macOS and Linux.</h1>
+        <p class="lede">Use these stable commands if you want the same install path to keep working as new releases are published.</p>
+      </section>
+
+      <section class="section grid two">
+        <article class="command-card">
+          <h2>macOS</h2>
+          <p>Homebrew install for Apple Silicon and Intel Macs.</p>
+          <pre><code>brew install seriousCoding/tap/mkscript</code></pre>
+        </article>
+        <article class="command-card">
+          <h2>Ubuntu and Debian</h2>
+          <p>Stable GitHub alias for the current Debian package.</p>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.deb
+sudo apt install ./mkscript.deb</code></pre>
+        </article>
+      </section>
+
+      <section class="section grid two">
+        <article class="command-card">
+          <h2>Fedora</h2>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.rpm
+sudo dnf install ./mkscript.rpm</code></pre>
+        </article>
+        <article class="command-card">
+          <h2>RHEL, Rocky Linux, and AlmaLinux</h2>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.rpm
+sudo yum install ./mkscript.rpm</code></pre>
+        </article>
+      </section>
+
+      <section class="section grid two">
+        <article class="panel">
+          <span class="pill">Verify</span>
+          <h2>Confirm the install</h2>
+          <pre><code>mkscript --version
+mkscript --help</code></pre>
+        </article>
+        <article class="panel">
+          <span class="pill">Download source</span>
+          <h2>Source tarball</h2>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.tar.gz</code></pre>
+        </article>
+      </section>
+
+      <section class="section panel">
+        <span class="pill">Notes</span>
+        <h2>Global shortcut behavior</h2>
+        <p>On Linux, `mkscript` uses `~/.local/bin` for personal shortcuts. On macOS, it prefers a personal `*local*/bin` or `~/bin` path already on `PATH`, then falls back to `~/.local/bin`.</p>
+        <div class="link-row">
+          <a class="button-secondary" href="https://github.com/seriousCoding/mkscript/blob/main/INSTALL.md">Read the full install guide in the repo</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Install docs for mkscript.</p>
+      <p><a href="/releases/">Release links and checksums</a></p>
+    </footer>
+  </body>
+</html>

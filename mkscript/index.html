@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>mkscript | Bash script generator for macOS and Linux</title>
+    <meta name="description" content="mkscript creates executable Bash script stubs, supports strict mode, and manages personal command shortcuts on macOS, Ubuntu, Debian, Fedora, and other Linux systems.">
+    <link rel="canonical" href="https://seriouscoding.github.io/mkscript/">
+    <meta property="og:title" content="mkscript">
+    <meta property="og:description" content="Create Bash script stubs and personal command shortcuts on macOS and Linux.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seriouscoding.github.io/mkscript/">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "mkscript",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": ["macOS", "Linux"],
+        "codeRepository": "https://github.com/seriousCoding/mkscript",
+        "downloadUrl": "https://github.com/seriousCoding/mkscript/releases/latest",
+        "description": "Create executable Bash script stubs and personal command shortcuts with strict mode support."
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="/">seriousCoding packages</a>
+        <div class="nav-links">
+          <a href="/mkscript/">mkscript</a>
+          <a href="/install/">Install</a>
+          <a href="/releases/">Releases</a>
+          <a href="https://github.com/seriousCoding/mkscript">GitHub</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Bash utility</div>
+        <h1>mkscript</h1>
+        <p class="lede">`mkscript` creates executable Bash script skeletons in the current directory and optionally manages a personal global shortcut for each script. It is built for small day-to-day shell workflows on macOS and Linux.</p>
+        <div class="hero-actions">
+          <a class="button" href="/install/">Install mkscript</a>
+          <a class="button-secondary" href="https://github.com/seriousCoding/mkscript/releases/latest">Latest release</a>
+        </div>
+      </section>
+
+      <section class="section grid two">
+        <article class="panel">
+          <span class="pill">Core behavior</span>
+          <h2>What mkscript does</h2>
+          <ul class="meta-list">
+            <li>Create a new executable Bash file with <code>#!/usr/bin/env bash</code></li>
+            <li>Add <code>set -euo pipefail</code> with <code>-s</code> or <code>--strict</code></li>
+            <li>Create a personal shortcut with <code>-g</code> or <code>--global</code></li>
+            <li>Link an existing script later with <code>-l</code> or <code>--link</code></li>
+            <li>Check an existing shortcut with <code>-c</code></li>
+            <li>Remove a shortcut with <code>-r</code></li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <span class="pill">Examples</span>
+          <h2>Common commands</h2>
+          <div class="grid">
+            <div class="command-card">
+              <h3>Create a script</h3>
+              <pre><code>mkscript demo</code></pre>
+            </div>
+            <div class="command-card">
+              <h3>Create a strict-mode script</h3>
+              <pre><code>mkscript -s deploy</code></pre>
+            </div>
+            <div class="command-card">
+              <h3>Create and link globally</h3>
+              <pre><code>mkscript demo -g
+mkscript -g demo -s</code></pre>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section grid three">
+        <article class="package-card">
+          <span class="pill">macOS</span>
+          <h3>Homebrew install</h3>
+          <pre><code>brew install seriousCoding/tap/mkscript</code></pre>
+        </article>
+        <article class="package-card">
+          <span class="pill">Debian and Ubuntu</span>
+          <h3>Stable package alias</h3>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.deb
+sudo apt install ./mkscript.deb</code></pre>
+        </article>
+        <article class="package-card">
+          <span class="pill">Fedora and RPM-family</span>
+          <h3>Stable package alias</h3>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.rpm
+sudo dnf install ./mkscript.rpm</code></pre>
+        </article>
+      </section>
+
+      <section class="section grid two">
+        <article class="panel">
+          <span class="pill">Verification</span>
+          <h2>Checksums and release assets</h2>
+          <p>mkscript publishes stable GitHub release aliases for the Debian package, RPM package, source tarball, and checksum file so install commands can stay consistent across releases.</p>
+          <div class="link-row">
+            <a class="button-secondary" href="/releases/">View release links and checksums</a>
+            <a class="button-secondary" href="https://github.com/seriousCoding/mkscript/releases/latest/download/SHA256SUMS">Download SHA256SUMS</a>
+          </div>
+        </article>
+        <article class="panel">
+          <span class="pill">Repository</span>
+          <h2>Source, packaging, and official distro docs</h2>
+          <p>The GitHub repository includes tests, Debian packaging, RPM packaging, Homebrew support, release automation, and a detailed packaging path document for Debian, Ubuntu, Fedora, and EPEL.</p>
+          <div class="link-row">
+            <a class="button-secondary" href="https://github.com/seriousCoding/mkscript">Open the repository</a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Current public package page for mkscript.</p>
+      <p><a href="/">Back to package hub</a></p>
+    </footer>
+  </body>
+</html>

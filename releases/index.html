@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>mkscript downloads, checksums, and release links</title>
+    <meta name="description" content="Stable GitHub download links, current release links, and checksum files for mkscript.">
+    <link rel="canonical" href="https://seriouscoding.github.io/releases/">
+    <meta property="og:title" content="mkscript releases and checksums">
+    <meta property="og:description" content="Stable download aliases and checksum links for mkscript.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seriouscoding.github.io/releases/">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="/">seriousCoding packages</a>
+        <div class="nav-links">
+          <a href="/mkscript/">mkscript</a>
+          <a href="/install/">Install</a>
+          <a href="/releases/">Releases</a>
+          <a href="https://github.com/seriousCoding/mkscript">GitHub</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Release links</div>
+        <h1>Stable download paths and checksums.</h1>
+        <p class="lede">These links are designed to stay friendly for users and scripts. The stable aliases always target the latest mkscript release.</p>
+      </section>
+
+      <section class="section grid two">
+        <article class="panel">
+          <span class="pill">Stable aliases</span>
+          <h2>Latest download URLs</h2>
+          <ul class="meta-list">
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.deb">mkscript.deb</a></li>
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.rpm">mkscript.rpm</a></li>
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.tar.gz">mkscript.tar.gz</a></li>
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.rb">mkscript.rb</a></li>
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/latest/download/SHA256SUMS">SHA256SUMS</a></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <span class="pill">Current release</span>
+          <h2>Version-specific links for v1.1.0</h2>
+          <ul class="meta-list">
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/tag/v1.1.0">Release page</a></li>
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/download/v1.1.0/mkscript_1.1.0-1_all.deb">Debian package</a></li>
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/download/v1.1.0/mkscript-1.1.0-1.fc42.noarch.rpm">RPM package</a></li>
+            <li><a href="https://github.com/seriousCoding/mkscript/releases/download/v1.1.0/mkscript-1.1.0.tar.gz">Source tarball</a></li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section grid two">
+        <article class="command-card">
+          <h2>Verify the source tarball</h2>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.tar.gz
+curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/SHA256SUMS
+shasum -a 256 mkscript.tar.gz</code></pre>
+        </article>
+        <article class="command-card">
+          <h2>Verify a Linux package</h2>
+          <pre><code>curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/mkscript.deb
+curl -LO https://github.com/seriousCoding/mkscript/releases/latest/download/SHA256SUMS
+sha256sum mkscript.deb</code></pre>
+        </article>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Release links and checksum references for mkscript.</p>
+    </footer>
+  </body>
+</html>
